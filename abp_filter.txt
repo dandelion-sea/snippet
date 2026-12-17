@@ -89,3 +89,6 @@ zhihu.com##.HotSearchCard
 zhuanlan.zhihu.com##.Recommendations-Main
 ! 类似知乎专栏的相关推荐，可能是知乎“想法”？https://www.zhihu.com/tardis/zm/art/621460269
 zhihu.com##.Card.RelatedReadings
+
+! 傻逼google侧边栏
+google.com##div[jsname="LNItVb"], div[data-lhsr]
