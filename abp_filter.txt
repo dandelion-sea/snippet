@@ -92,3 +92,5 @@ zhihu.com##.Card.RelatedReadings
 
 ! 傻逼google侧边栏
 google.com##div[jsname="LNItVb"], div[data-lhsr]
+! google域名被放在“可接受广告”下面了，需要关掉“可接受广告”，或者手动添加下面这个规则
+! google.com#$#hide-if-matches-xpath '//div[@jsname="LNItVb" or @data-lhsr]'
